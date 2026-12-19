@@ -24,10 +24,10 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 </style>
 </head>
 <body><style>
-nav{position:sticky;top:0;z-index:5;background:var(--m);color:#fff8ef}
+nav{position:sticky;top:0;z-index:5;background:var(--card);color:var(--ink);border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgba(60,30,10,.06)}nav ul li:last-child a{background:var(--m);color:#fff;padding:8px 16px;border-radius:999px;opacity:1}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:17px}
-.brand img{width:40px;height:40px;border-radius:50%;border:2px solid #fff8ef}
+.brand img{width:42px;height:42px;border-radius:50%;box-shadow:0 0 0 2px var(--card),0 2px 8px rgba(60,30,10,.25)}
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-weight:600;font-size:15px}
 nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoration:underline}
 @media(max-width:720px){nav .wrap{flex-wrap:wrap;height:auto;padding-block:10px;gap:8px}nav ul{width:100%;overflow-x:auto;gap:18px;padding-bottom:4px;white-space:nowrap;scrollbar-width:none}nav ul::-webkit-scrollbar{display:none}nav ul li{flex:none}}
@@ -91,7 +91,7 @@ ol.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:3
 </div></div></section><style>
 footer{background:var(--md);color:#fff8ef;padding:40px 0}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
-footer .brand img{width:48px;height:48px}
+footer .brand img{width:48px;height:48px;box-shadow:0 0 0 3px #fff8ef}
 footer ul{display:flex;flex-wrap:wrap;gap:18px;list-style:none;margin:0;padding:0;font-weight:600}
 footer small{display:block;opacity:.75;margin-top:4px}
 </style>
