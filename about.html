@@ -30,10 +30,10 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .brand img{width:40px;height:40px;border-radius:50%;border:2px solid #fff8ef}
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-weight:600;font-size:15px}
 nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoration:underline}
-@media(max-width:720px){nav ul li:not(:last-child){display:none}}
+@media(max-width:720px){nav .wrap{flex-wrap:wrap;height:auto;padding-block:10px;gap:8px}nav ul{width:100%;overflow-x:auto;gap:18px;padding-bottom:4px;white-space:nowrap;scrollbar-width:none}nav ul::-webkit-scrollbar{display:none}nav ul li{flex:none}}
 </style>
 <nav><div class="wrap">
-  <a class="brand" href="index.html"><img src="img/logo.jpg" alt="What Cook Next logo">What Cook Next <span style="opacity:.7;font-weight:600">(WCN)</span></a>
+  <a class="brand" href="index.html"><img src="logo.jpg" alt="What Cook Next logo">What Cook Next <span style="opacity:.7;font-weight:600">(WCN)</span></a>
   <ul><li><a href="this-week.html">This week</a></li><li><a href="archive.html">Past plans</a></li><li><a href="index.html#recipes">Recipes</a></li><li><a href="about.html">About</a></li><li><a href="https://whatsapp.com/channel/0029VbEragv9sBIBVHFiDM3A">Join free</a></li></ul>
 </div></nav>
 <!-- HOLIDAY BANNER: delete this block after the holidays -->
@@ -87,7 +87,7 @@ ol.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:3
     <p>Join free on WhatsApp. New plan every Friday, right in your Updates tab. Forward it to them, you're welcome in advance.</p>
     <a class="btn wa" href="https://whatsapp.com/channel/0029VbEragv9sBIBVHFiDM3A">Join the WhatsApp channel</a>
   </div>
-  <div class="qr"><img src="img/qr.png" alt="QR code for the What Cook Next WhatsApp channel">Scan to join free</div>
+  <div class="qr"><img src="qr.png" alt="QR code for the What Cook Next WhatsApp channel">Scan to join free</div>
 </div></div></section><style>
 footer{background:var(--md);color:#fff8ef;padding:40px 0}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
@@ -96,7 +96,7 @@ footer ul{display:flex;flex-wrap:wrap;gap:18px;list-style:none;margin:0;padding:
 footer small{display:block;opacity:.75;margin-top:4px}
 </style>
 <footer><div class="wrap">
-  <div><a class="brand" href="index.html"><img src="img/logo.jpg" alt="">What Cook Next (WCN)</a><small>Free weekly desi meal plans. #WCNmealplan</small></div>
+  <div><a class="brand" href="index.html"><img src="logo.jpg" alt="">What Cook Next (WCN)</a><small>Free weekly desi meal plans. #WCNmealplan</small></div>
   <ul>
     <li><a href="https://whatsapp.com/channel/0029VbEragv9sBIBVHFiDM3A">WhatsApp</a></li>
     <li><a href="https://www.youtube.com/@WhatCookNext">YouTube</a></li>

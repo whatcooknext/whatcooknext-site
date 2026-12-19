@@ -32,10 +32,10 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .brand img{width:40px;height:40px;border-radius:50%;border:2px solid #fff8ef}
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-weight:600;font-size:15px}
 nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoration:underline}
-@media(max-width:720px){nav ul li:not(:last-child){display:none}}
+@media(max-width:720px){nav .wrap{flex-wrap:wrap;height:auto;padding-block:10px;gap:8px}nav ul{width:100%;overflow-x:auto;gap:18px;padding-bottom:4px;white-space:nowrap;scrollbar-width:none}nav ul::-webkit-scrollbar{display:none}nav ul li{flex:none}}
 </style>
 <nav><div class="wrap">
-  <a class="brand" href="index.html"><img src="img/logo.jpg" alt="What Cook Next logo">What Cook Next <span style="opacity:.7;font-weight:600">(WCN)</span></a>
+  <a class="brand" href="index.html"><img src="logo.jpg" alt="What Cook Next logo">What Cook Next <span style="opacity:.7;font-weight:600">(WCN)</span></a>
   <ul><li><a href="this-week.html">This week</a></li><li><a href="archive.html">Past plans</a></li><li><a href="index.html#recipes">Recipes</a></li><li><a href="about.html">About</a></li><li><a href="https://whatsapp.com/channel/0029VbEragv9sBIBVHFiDM3A">Join free</a></li></ul>
 </div></nav>
 <!-- HOLIDAY BANNER: delete this block after the holidays -->
@@ -68,7 +68,7 @@ nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoratio
       <a class="btn b2" href="this-week.html">See this week's plan</a>
     </div>
   </div>
-  <figure class="pol" style="margin:0"><div class="tape"></div><video src="img/hero_loop.mp4" poster="img/hero_poster.jpg" autoplay muted loop playsinline aria-label="Dal being poured over a rice mound, then methi bhaji on top" style="display:block;width:100%;aspect-ratio:4/4.3;object-fit:cover;border-radius:3px"></video><span class="cv">Varan bhaat + methi bhaji</span></figure>
+  <figure class="pol" style="margin:0"><div class="tape"></div><video src="hero_loop.mp4" poster="hero_poster.jpg" autoplay muted loop playsinline aria-label="Dal being poured over a rice mound, then methi bhaji on top" style="display:block;width:100%;aspect-ratio:4/4.3;object-fit:cover;border-radius:3px"></video><span class="cv">Varan bhaat + methi bhaji</span></figure>
 </div></header>
 
 <style>
@@ -150,7 +150,7 @@ nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoratio
     <p>Join free on WhatsApp. New plan every Friday, right in your Updates tab. Forward it to them, you're welcome in advance.</p>
     <a class="btn wa" href="https://whatsapp.com/channel/0029VbEragv9sBIBVHFiDM3A">Join the WhatsApp channel</a>
   </div>
-  <div class="qr"><img src="img/qr.png" alt="QR code for the What Cook Next WhatsApp channel">Scan to join free</div>
+  <div class="qr"><img src="qr.png" alt="QR code for the What Cook Next WhatsApp channel">Scan to join free</div>
 </div></div></section>
 
 <style>
@@ -161,7 +161,7 @@ footer ul{display:flex;flex-wrap:wrap;gap:18px;list-style:none;margin:0;padding:
 footer small{display:block;opacity:.75;margin-top:4px}
 </style>
 <footer><div class="wrap">
-  <div><a class="brand" href="index.html"><img src="img/logo.jpg" alt="">What Cook Next (WCN)</a><small>Free weekly desi meal plans. #WCNmealplan</small></div>
+  <div><a class="brand" href="index.html"><img src="logo.jpg" alt="">What Cook Next (WCN)</a><small>Free weekly desi meal plans. #WCNmealplan</small></div>
   <ul>
     <li><a href="https://whatsapp.com/channel/0029VbEragv9sBIBVHFiDM3A">WhatsApp</a></li>
     <li><a href="https://www.youtube.com/@WhatCookNext">YouTube</a></li>
@@ -179,7 +179,7 @@ const R=[["hero","Pudina soya pulao","1-pot, Instant Pot","Full recipe","recipe-
  ["methi","Methi bhaji + yellow dal","Monday's main","Full recipe","recipe-methi-bhaji-yellow-dal.html"],
  ["toast","Cheese garlic toast","10-minute breakfast","Coming soon","https://www.instagram.com/whatcooknext.us"],
  ["chicken","Chicken curry","Sunday special","On Instagram","https://www.instagram.com/whatcooknext.us"]];
-set('rg',R.map(([img,t,s,cta,u])=>`<a class="rc" href="${u}"><img src="img/${img}.jpg" alt="${esc(t)}" loading="lazy"><div><b>${esc(t)}</b><small>${esc(s)}</small><br><em>${esc(cta)} →</em></div></a>`).join(''));
+set('rg',R.map(([img,t,s,cta,u])=>`<a class="rc" href="${u}"><img src="${img}.jpg" alt="${esc(t)}" loading="lazy"><div><b>${esc(t)}</b><small>${esc(s)}</small><br><em>${esc(cta)} →</em></div></a>`).join(''));
 }
 </script>
 <script src="plans.js"></script>
