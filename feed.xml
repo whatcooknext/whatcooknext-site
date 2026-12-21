@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>What Cook Next (WCN)</title>
+  <link>https://whatcooknext.com/</link>
+  <atom:link href="https://whatcooknext.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Desi recipes and a free weekly meal plan. Aaj kya banau? Sorted.</description>
+  <language>en</language>
+
+  <item>
+    <title>Methi Bhaji + Yellow Dal (Varan)</title>
+    <link>https://whatcooknext.com/recipe-methi-bhaji-yellow-dal.html</link>
+    <guid>https://whatcooknext.com/recipe-methi-bhaji-yellow-dal.html</guid>
+    <pubDate>Sat, 19 Dec 2026 10:00:00 -0500</pubDate>
+    <description>Dry methi bhaji with chana dal and a toor-moong yellow dal with garlic tadka. Maharashtrian comfort food, step by step.</description>
+    <enclosure url="https://whatcooknext.com/pin_methi-bhaji-yellow-dal.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://whatcooknext.com/pin_methi-bhaji-yellow-dal.jpg" medium="image"/>
+  </item>
+
+  <item>
+    <title>Pudina Soya Pulao (One-Pot Instant Pot)</title>
+    <link>https://whatcooknext.com/recipe-pudina-soya-pulao.html</link>
+    <guid>https://whatcooknext.com/recipe-pudina-soya-pulao.html</guid>
+    <pubDate>Fri, 18 Dec 2026 10:00:00 -0500</pubDate>
+    <description>One-pot Instant Pot pulao with a fresh mint-coriander paste and soya chunks. Tiffin-friendly, ready in 35 minutes.</description>
+    <enclosure url="https://whatcooknext.com/pin_pudina-soya-pulao.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://whatcooknext.com/pin_pudina-soya-pulao.jpg" medium="image"/>
+  </item>
+
+  <item>
+    <title>Desi Weekly Meal Plan: Dec 14–20</title>
+    <link>https://whatcooknext.com/plan-dec-14-20.html</link>
+    <guid>https://whatcooknext.com/plan-dec-14-20.html</guid>
+    <pubDate>Mon, 14 Dec 2026 10:00:00 -0500</pubDate>
+    <description>A free week of Indian home cooking: breakfast + one main meal a day, Sunday prep and a grocery list.</description>
+    <enclosure url="https://whatcooknext.com/pin_plan-dec-14-20.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://whatcooknext.com/pin_plan-dec-14-20.jpg" medium="image"/>
+  </item>
+
+  <item>
+    <title>Desi Weekly Meal Plan: Dec 7–13</title>
+    <link>https://whatcooknext.com/plan-dec-07-13.html</link>
+    <guid>https://whatcooknext.com/plan-dec-07-13.html</guid>
+    <pubDate>Mon, 07 Dec 2026 10:00:00 -0500</pubDate>
+    <description>Our first free weekly desi meal plan: palak dal, matki usal, chicken curry and more, with Sunday prep.</description>
+    <enclosure url="https://whatcooknext.com/pin_plan-dec-07-13.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://whatcooknext.com/pin_plan-dec-07-13.jpg" medium="image"/>
+  </item>
+</channel>
+</rss>
