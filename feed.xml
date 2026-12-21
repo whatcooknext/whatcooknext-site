@@ -7,44 +7,86 @@
   <description>Desi recipes and a free weekly meal plan. Aaj kya banau? Sorted.</description>
   <language>en</language>
 
+    <item>
+    <title>No Curd, No Tomato Chicken Curry</title>
+    <link>https://whatcooknext.com/recipe-chicken-curry.html</link>
+    <guid>https://whatcooknext.com/recipe-chicken-curry.html</guid>
+    <pubDate>Sat, 19 Dec 2026 12:05:00 -0500</pubDate>
+    <description>Thick, rich desi chicken curry with no curd and no tomato. The secret is a caramelised onion and roasted coconut paste.</description>
+    <enclosure url="https://whatcooknext.com/pin2_chicken-curry.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://whatcooknext.com/pin2_chicken-curry.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Crispy Rajgira Tikki</title>
+    <link>https://whatcooknext.com/recipe-rajgira-tikki.html</link>
+    <guid>https://whatcooknext.com/recipe-rajgira-tikki.html</guid>
+    <pubDate>Sat, 19 Dec 2026 12:04:00 -0500</pubDate>
+    <description>Crispy rajgira (amaranth) and potato tikkis made in just 1 spoon of ghee. Upwas-friendly and gluten-free.</description>
+    <enclosure url="https://whatcooknext.com/pin2_rajgira-tikki.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://whatcooknext.com/pin2_rajgira-tikki.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Palakkura Pappu (Palak Dal)</title>
+    <link>https://whatcooknext.com/recipe-palak-dal.html</link>
+    <guid>https://whatcooknext.com/recipe-palak-dal.html</guid>
+    <pubDate>Sat, 19 Dec 2026 12:03:00 -0500</pubDate>
+    <description>Telangana-style palak dal with toor and moong dal, cooked in the Instant Pot and finished with a garlic ghee tadka.</description>
+    <enclosure url="https://whatcooknext.com/pin2_palak-dal.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://whatcooknext.com/pin2_palak-dal.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Vangyacha Bharit (Baingan Bharta)</title>
+    <link>https://whatcooknext.com/recipe-baingan-bharta.html</link>
+    <guid>https://whatcooknext.com/recipe-baingan-bharta.html</guid>
+    <pubDate>Sat, 19 Dec 2026 12:02:00 -0500</pubDate>
+    <description>Smoky Maharashtrian baingan bharta, roasted straight on the induction with a jali. No gas, no grill. Best with jowar bhakri.</description>
+    <enclosure url="https://whatcooknext.com/pin2_baingan-bharta.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://whatcooknext.com/pin2_baingan-bharta.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Sweet Potato Carrot Paratha</title>
+    <link>https://whatcooknext.com/recipe-sweet-potato-paratha.html</link>
+    <guid>https://whatcooknext.com/recipe-sweet-potato-paratha.html</guid>
+    <pubDate>Sat, 19 Dec 2026 12:01:00 -0500</pubDate>
+    <description>Soft sweet potato and carrot paratha with ajwain and til, kneaded with almost no water. A filling, tiffin-friendly breakfast.</description>
+    <enclosure url="https://whatcooknext.com/pin2_sweet-potato-paratha.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://whatcooknext.com/pin2_sweet-potato-paratha.jpg" medium="image"/>
+  </item>
   <item>
     <title>Methi Bhaji + Yellow Dal (Varan)</title>
     <link>https://whatcooknext.com/recipe-methi-bhaji-yellow-dal.html</link>
     <guid>https://whatcooknext.com/recipe-methi-bhaji-yellow-dal.html</guid>
     <pubDate>Sat, 19 Dec 2026 10:00:00 -0500</pubDate>
     <description>Dry methi bhaji with chana dal and a toor-moong yellow dal with garlic tadka. Maharashtrian comfort food, step by step.</description>
-    <enclosure url="https://whatcooknext.com/pin_methi-bhaji-yellow-dal.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://whatcooknext.com/pin_methi-bhaji-yellow-dal.jpg" medium="image"/>
+    <enclosure url="https://whatcooknext.com/pin2_methi-bhaji-yellow-dal.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://whatcooknext.com/pin2_methi-bhaji-yellow-dal.jpg" medium="image"/>
   </item>
-
   <item>
     <title>Pudina Soya Pulao (One-Pot Instant Pot)</title>
     <link>https://whatcooknext.com/recipe-pudina-soya-pulao.html</link>
     <guid>https://whatcooknext.com/recipe-pudina-soya-pulao.html</guid>
     <pubDate>Fri, 18 Dec 2026 10:00:00 -0500</pubDate>
     <description>One-pot Instant Pot pulao with a fresh mint-coriander paste and soya chunks. Tiffin-friendly, ready in 35 minutes.</description>
-    <enclosure url="https://whatcooknext.com/pin_pudina-soya-pulao.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://whatcooknext.com/pin_pudina-soya-pulao.jpg" medium="image"/>
+    <enclosure url="https://whatcooknext.com/pin2_pudina-soya-pulao.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://whatcooknext.com/pin2_pudina-soya-pulao.jpg" medium="image"/>
   </item>
-
   <item>
     <title>Desi Weekly Meal Plan: Dec 14–20</title>
     <link>https://whatcooknext.com/plan-dec-14-20.html</link>
     <guid>https://whatcooknext.com/plan-dec-14-20.html</guid>
     <pubDate>Mon, 14 Dec 2026 10:00:00 -0500</pubDate>
     <description>A free week of Indian home cooking: breakfast + one main meal a day, Sunday prep and a grocery list.</description>
-    <enclosure url="https://whatcooknext.com/pin_plan-dec-14-20.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://whatcooknext.com/pin_plan-dec-14-20.jpg" medium="image"/>
+    <enclosure url="https://whatcooknext.com/pin2_plan-dec-14-20.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://whatcooknext.com/pin2_plan-dec-14-20.jpg" medium="image"/>
   </item>
-
   <item>
     <title>Desi Weekly Meal Plan: Dec 7–13</title>
     <link>https://whatcooknext.com/plan-dec-07-13.html</link>
     <guid>https://whatcooknext.com/plan-dec-07-13.html</guid>
     <pubDate>Mon, 07 Dec 2026 10:00:00 -0500</pubDate>
     <description>Our first free weekly desi meal plan: palak dal, matki usal, chicken curry and more, with Sunday prep.</description>
-    <enclosure url="https://whatcooknext.com/pin_plan-dec-07-13.jpg" type="image/jpeg" length="0"/>
-    <media:content url="https://whatcooknext.com/pin_plan-dec-07-13.jpg" medium="image"/>
+    <enclosure url="https://whatcooknext.com/pin2_plan-dec-07-13.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://whatcooknext.com/pin2_plan-dec-07-13.jpg" medium="image"/>
   </item>
 </channel>
 </rss>
