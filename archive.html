@@ -31,10 +31,10 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .brand img{width:42px;height:42px;border-radius:50%;box-shadow:0 0 0 2px var(--card),0 2px 8px rgba(60,30,10,.25)}
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-weight:600;font-size:15px}
 nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoration:underline}
-@media(max-width:720px){nav .wrap{flex-wrap:wrap;height:auto;padding-block:10px;gap:8px}nav ul{width:100%;overflow-x:auto;gap:18px;padding-bottom:4px;white-space:nowrap;scrollbar-width:none}nav ul::-webkit-scrollbar{display:none}nav ul li{flex:none}}
+@media(max-width:720px){nav .wrap{flex-wrap:wrap;height:auto;padding-block:10px;gap:8px}nav ul{width:100%;overflow-x:auto;gap:18px;padding-bottom:4px;white-space:nowrap;scrollbar-width:none}nav ul::-webkit-scrollbar{display:none}nav ul li{flex:none}nav .wrap{position:relative}nav ul li:last-child{position:absolute;top:12px;right:16px}nav ul li:last-child a{padding:7px 14px;font-size:14px}nav .wcn{display:none}}
 </style>
 <nav><div class="wrap">
-  <a class="brand" href="index.html"><img src="logo.jpg" alt="What Cook Next logo">What Cook Next <span style="opacity:.7;font-weight:600">(WCN)</span></a>
+  <a class="brand" href="index.html"><img src="logo.jpg" alt="What Cook Next logo">What Cook Next <span class="wcn" style="opacity:.7;font-weight:600">(WCN)</span></a>
   <ul><li><a href="this-week.html">This week</a></li><li><a href="archive.html">Past plans</a></li><li><a href="index.html#recipes">Recipes</a></li><li><a href="about.html">About</a></li><li><a href="https://whatsapp.com/channel/0029VbEragv9sBIBVHFiDM3A">Join free</a></li></ul>
 </div></nav>
 <!-- HOLIDAY BANNER: delete this block after the holidays -->
