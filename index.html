@@ -177,16 +177,16 @@ footer small{display:block;opacity:.75;margin-top:4px}
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const set=(i,h)=>{const e=document.getElementById(i);if(e)e.innerHTML=h};
-const R=[["hero","Pudina soya pulao","1-pot, Instant Pot","Full recipe","recipe-pudina-soya-pulao.html"],
- ["methi","Methi bhaji + yellow dal","Maharashtrian comfort","Full recipe","recipe-methi-bhaji-yellow-dal.html"],
- ["paratha","Sweet potato carrot paratha","Healthy nashta","Full recipe","recipe-sweet-potato-paratha.html"],
- ["chicken","No curd, no tomato chicken curry","Sunday special","Full recipe","recipe-chicken-curry.html"],
- ["palak-dal","Palak dal (Palakkura pappu)","Mom's special","Full recipe","recipe-palak-dal.html"],
- ["bharta","Smoky baingan bharta","No gas needed","Full recipe","recipe-baingan-bharta.html"],
- ["tikki","Crispy rajgira tikki","Upwas special","Full recipe","recipe-rajgira-tikki.html"],
+const R=[["methi","Methi bhaji + varan bhaat","Maharashtrian comfort","Full recipe","recipe-methi-bhaji-yellow-dal.html"],
+ ["paratha","Sweet potato carrot paratha","Soft & tiffin-friendly","Full recipe","recipe-sweet-potato-paratha.html"],
  ["toast","Garlic cheese toast","No oven, on a pan","Full recipe","recipe-garlic-cheese-toast.html"],
- ["pesarattu","Sprouts pesarattu","No soaking, no fermenting","Full recipe","recipe-sprouts-pesarattu.html"],
- ["lasooni","Lasooni moong palak","Garlic tadka comfort","Full recipe","recipe-lasooni-moong-palak.html"]];
+ ["tikki","Crispy rajgira tikki","Upwas special","Full recipe","recipe-rajgira-tikki.html"],
+ ["pesarattu","Sprouts pesarattu","New · No soaking, no fermenting","Full recipe","recipe-sprouts-pesarattu.html"],
+ ["palak-dal","Palak dal (Palakkura pappu)","Mom's special","Full recipe","recipe-palak-dal.html"],
+ ["lasooni","Lasooni moong palak","Garlic tadka comfort","Full recipe","recipe-lasooni-moong-palak.html"],
+ ["chicken","No curd, no tomato chicken curry","Sunday special","Full recipe","recipe-chicken-curry.html"],
+ ["hero","Pudina soya pulao","1-pot, Instant Pot","Full recipe","recipe-pudina-soya-pulao.html"],
+ ["bharta","Smoky baingan bharta","No gas needed","Full recipe","recipe-baingan-bharta.html"]];
 set('rg',R.map(([img,t,s,cta,u])=>`<a class="rc" href="${u}"><img src="${img}.jpg" alt="${esc(t)}" loading="lazy"><div><b>${esc(t)}</b><small>${esc(s)}</small><br><em>${esc(cta)} →</em></div></a>`).join(''));
 }
 </script>
