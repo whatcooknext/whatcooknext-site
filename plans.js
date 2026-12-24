@@ -9,7 +9,7 @@ window.PLANS = [
 {
   id: "dec-28-jan-3", label: "Dec 28 – Jan 3", file: "this-week.html",
   intro: "Last plan of 2026! NYE pav bhaji party at home, and a light reset after.",
-  prep: ["Check fridge: use last week's leftover veggies first", "Clean shepu (dill) for Monday, it wilts in 2 days", "Soak matki today: sprouts ready by Tuesday", "Freeze Wednesday's chicken, buy Sunday's on Sat", "Pav: buy Monday (misal) + Wednesday (pav bhaji)"],
+  prep: ["Check fridge: use last week's leftover veggies first", "Clean shepu (dill) for Monday, it wilts in 2 days", "Soak matki today: sprouts ready by Tuesday", "Non-veg? Freeze Wednesday's chicken, buy Sunday's fresh on Sat", "Veg? Skip the chicken, grab paneer for Wed + Sun", "Pav: buy Monday (misal) + Wednesday (pav bhaji)"],
   days: [
     ["Monday", "Greens day", "#7a9a74", ["Sevai upma", "20 min"], ["Shepu bhaji + toor dal + jowar bhakri", "45 min", "rice works too"]],
     ["Tuesday", "Sprouts day", "#9bb055", ["Aloo paratha + curd", "35 min", "boil potatoes Mon night"], ["Misal pav", "50 min", "matki soaked Sunday"]],
