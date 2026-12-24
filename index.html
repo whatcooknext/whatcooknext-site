@@ -34,7 +34,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .brand img{width:42px;height:42px;border-radius:50%;box-shadow:0 0 0 2px var(--card),0 2px 8px rgba(60,30,10,.25)}
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-weight:600;font-size:15px}
 nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoration:underline}
-@media(max-width:720px){nav .wrap{flex-wrap:wrap;height:auto;padding-block:10px;gap:8px}nav ul{width:100%;overflow-x:auto;gap:18px;padding-bottom:4px;white-space:nowrap;scrollbar-width:none}nav ul::-webkit-scrollbar{display:none}nav ul li{flex:none}nav .wrap{position:relative}nav ul li:last-child{position:absolute;top:12px;right:16px}nav ul li:last-child a{padding:7px 14px;font-size:14px}nav .wcn{display:none}}
+@media(max-width:720px){nav .wrap{flex-wrap:wrap;height:auto;padding-block:10px;gap:8px}nav ul{width:100%;overflow-x:auto;gap:18px;padding-bottom:4px;white-space:nowrap;scrollbar-width:none}nav ul::-webkit-scrollbar{display:none}nav{position:static}nav ul li{flex:none}nav .wrap{position:relative}nav ul li:last-child{position:absolute;top:12px;right:16px}nav ul li:last-child a{padding:7px 14px;font-size:14px}nav .wcn{display:none}}
 </style>
 <nav><div class="wrap">
   <a class="brand" href="index.html"><img src="logo.jpg" alt="What Cook Next logo">What Cook Next <span class="wcn" style="opacity:.7;font-weight:600">(WCN)</span></a>
@@ -47,28 +47,29 @@ nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoratio
 
 
 <style>
-.hero{background:var(--mb);color:#fff8ef;padding:56px 0 72px}
+.hero{background:var(--mb);color:#fff8ef;padding:56px 0 52px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
 .hero .k{font-size:clamp(30px,4vw,40px);color:var(--y)}
 .hero h1{font-size:clamp(38px,5.6vw,60px);font-weight:800;margin:10px 0 18px;letter-spacing:-.01em;line-height:1.15}
 .hero p{font-size:18px;max-width:34em;opacity:.95;margin:0 0 28px}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}.hero .assure{font-size:14px;opacity:.85;margin:14px 0 0}
 .b1{background:var(--y);color:#3b2a20}.b2{border:2px solid #fff8ef;color:#fff8ef}
 .pol{background:#fffdf8;padding:14px 14px 56px;border-radius:6px;transform:rotate(-2deg);box-shadow:0 24px 50px rgba(30,10,10,.35);position:relative;max-width:470px;justify-self:center}
 .pol img{display:block;width:100%;aspect-ratio:4/4.3;object-fit:cover;border-radius:3px}
 .pol span{position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#3b2a20;font-size:28px}
 .tape{position:absolute;top:-16px;left:50%;width:130px;height:32px;margin-left:-65px;background:repeating-linear-gradient(90deg,#e8cf8a 0 8px,#d9b867 8px 12px);opacity:.9;transform:rotate(2deg)}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:36px}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:28px}.hero{padding:30px 0 36px}}
 </style>
 <header class="hero" id="top"><div class="wrap">
   <div>
     <div class="cv k">Aaj kya banau?</div>
     <h1>Sorted every Friday. <span class="hl">Free.</span></h1>
-    <p>A weekly desi meal plan: breakfast + one main meal a day, a 15-minute Sunday prep list and a grocery list so you buy only what's missing. Simple ghar ka khana, nothing fancy.</p>
+    <p>For busy desi homes who want ghar ka khana without the daily stress. Breakfast + one main meal a day (lunch or dinner, your call), a 15-minute Sunday prep list and a grocery list. Nothing fancy.</p>
     <div class="cta">
       <a class="btn b1" href="https://whatsapp.com/channel/0029VbEragv9sBIBVHFiDM3A">Get the plan on WhatsApp</a>
       <a class="btn b2" href="this-week.html">See this week's plan</a>
     </div>
+    <p class="assure">WhatsApp <b>channel</b>, not a group · your number stays private · 1–2 messages a week, no spam</p>
   </div>
   <figure class="pol" style="margin:0"><div class="tape"></div><video src="hero_loop.mp4" poster="hero_poster.jpg" autoplay muted loop playsinline aria-label="Dal being poured over a rice mound, then methi bhaji on top" style="display:block;width:100%;aspect-ratio:4/4.3;object-fit:cover;border-radius:3px"></video><span class="cv">Varan bhaat + methi bhaji</span></figure>
 </div></header>
@@ -110,6 +111,8 @@ nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoratio
 @media(max-width:1000px){.tdays{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:640px){.tdays{grid-template-columns:repeat(2,minmax(0,1fr))}.gate{grid-template-columns:1fr;padding:22px}.gate .lock{display:none}}
 </style>
+<section class="sample"><div class="wrap"><a class="sbox" href="plan-dec-14-20.html"><div><span class="cv">Free sample</span><h3>See a full week, exactly as it lands on WhatsApp</h3><p>Real plan from Dec 14–20: every breakfast + main, the Sunday prep list and the full grocery list.</p></div><b>Open the sample →</b></a></div></section>
+<style>.sample{padding:10px 0 34px}.sbox{display:flex;justify-content:space-between;align-items:center;gap:18px;background:#fffdf8;border:2px dashed var(--m);border-radius:18px;padding:20px 24px;color:#3b2a20;text-decoration:none}.sbox .cv{color:var(--m);font-size:22px}.sbox h3{margin:4px 0 6px;font-size:21px}.sbox p{margin:0;color:#6b5848;font-size:15px}.sbox b{white-space:nowrap;color:var(--m)}@media(max-width:640px){.sbox{flex-direction:column;align-items:flex-start}}</style>
 <section class="tease" id="plan"><div class="wrap">
   <h2>This week's plan</h2>
   <p class="sub" style="margin-bottom:24px"><span id="tlabel"></span> · <span id="tintro"></span></p>
@@ -126,7 +129,7 @@ nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoratio
 .rg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .rc{background:#fffdf8;color:#3b2a20;border-radius:14px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
 .rc img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
-.rc div{padding:14px 16px 18px}.rc b{display:block;font-size:17px}.rc small{color:#6b5848}
+.rc div{padding:12px 14px 14px}.rc b{display:block;font-size:17px}.rc small{color:#6b5848}
 .rc em{font-style:normal;font-weight:700;color:var(--m);font-size:14px}
 @media(max-width:900px){.rg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
@@ -144,7 +147,7 @@ nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoratio
 .qr{background:#fffcf5;border-radius:20px;padding:14px;text-align:center;color:#3b2a20;font-weight:600;font-size:14px}
 .qr img{width:200px;height:200px;display:block}
 .wa{background:#1f8f5f;color:#fff}
-@media(max-width:720px){.jb{grid-template-columns:1fr;padding:28px}.qr{justify-self:start}}
+@media(max-width:720px){.jb{grid-template-columns:1fr;padding:28px}.qr{display:none}}
 </style>
 <section class="join" id="join"><div class="wrap"><div class="jb">
   <div>
