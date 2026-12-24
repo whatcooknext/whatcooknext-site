@@ -101,15 +101,15 @@ nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoratio
 .tdays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin-top:8px}
 .tday{background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:14px;padding:14px 14px 16px}
 .tday h3{font-family:Caveat,cursive;font-size:32px}
-.tday .tag{display:block;font-size:12px;font-weight:700;color:var(--c);margin:2px 0 8px}
+.tday .tag{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--c);padding:3px 9px;border-radius:8px;margin:4px 0 10px}
 .tday b{font-size:15px;line-height:1.35;display:block}
-.tday.off{background:var(--y);color:#3b2a20;border-top-color:var(--y)}.tday.off .tag{color:#5a4030}
+.tday.off{background:var(--y);color:#3b2a20;border-top-color:var(--y)}.tday.off .tag{color:#fff;background:#5a4030}
 .gate{margin-top:24px;background:#1f5a3d;color:#fff8ef;border-radius:20px;padding:26px 30px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:24px;align-items:center}
 .gate .lock{font-size:44px}
 .gate h3{font-size:24px;margin-bottom:6px}.gate p{margin:0;opacity:.92}
 .gate .btn{background:var(--y);color:#3b2a20}
-@media(max-width:1000px){.tdays{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:640px){.tdays{grid-template-columns:repeat(2,minmax(0,1fr))}.gate{grid-template-columns:1fr;padding:22px}.gate .lock{display:none}}
+@media(max-width:1000px){.tdays{grid-template-columns:repeat(4,minmax(0,1fr))}.tdays>:last-child{grid-column:span 2}}
+@media(max-width:640px){.tdays{grid-template-columns:repeat(2,minmax(0,1fr))}.tdays>:last-child{grid-column:1/-1}.gate{grid-template-columns:1fr;padding:22px}.gate .lock{display:none}}
 </style>
 <section class="sample"><div class="wrap"><a class="sbox" href="plan-dec-14-20.html"><div><span class="cv">Free sample</span><h3>See a full week, exactly as it lands on WhatsApp</h3><p>Real plan from Dec 14–20: every breakfast + main, the Sunday prep list and the full grocery list.</p></div><b>Open the sample →</b></a></div></section>
 <style>.sample{padding:10px 0 34px}.sbox{display:flex;justify-content:space-between;align-items:center;gap:18px;background:#fffdf8;border:2px dashed var(--m);border-radius:18px;padding:20px 24px;color:#3b2a20;text-decoration:none}.sbox .cv{color:var(--m);font-size:22px}.sbox h3{margin:4px 0 6px;font-size:21px}.sbox p{margin:0;color:#6b5848;font-size:15px}.sbox b{white-space:nowrap;color:var(--m)}@media(max-width:640px){.sbox{flex-direction:column;align-items:flex-start}}</style>
@@ -129,7 +129,7 @@ nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoratio
 .rg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .rc{background:#fffdf8;color:#3b2a20;border-radius:14px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
 .rc img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
-.rc div{padding:12px 14px 14px}.rc b{display:block;font-size:17px}.rc small{color:#6b5848}
+.rc div{padding:12px 14px 14px;flex:1;display:flex;flex-direction:column}.rc em{margin-top:auto;padding-top:8px}.rc b{display:block;font-size:17px}.rc small{color:#6b5848}
 .rc em{font-style:normal;font-weight:700;color:var(--m);font-size:14px}
 @media(max-width:900px){.rg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
@@ -147,7 +147,7 @@ nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoratio
 .qr{background:#fffcf5;border-radius:20px;padding:14px;text-align:center;color:#3b2a20;font-weight:600;font-size:14px}
 .qr img{width:200px;height:200px;display:block}
 .wa{background:#1f8f5f;color:#fff}
-@media(max-width:720px){.jb{grid-template-columns:1fr;padding:28px}.qr{display:none}}
+@media(max-width:720px){.jb{grid-template-columns:1fr;padding:28px;text-align:center}.jb .btn{display:flex;justify-content:center;align-items:center;width:100%;box-sizing:border-box}.qr{display:none}}
 </style>
 <section class="join" id="join"><div class="wrap"><div class="jb">
   <div>
