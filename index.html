@@ -42,7 +42,7 @@ nav ul a{text-decoration:none;opacity:.9}nav ul a.on{opacity:1;color:var(--m);bo
 </div></nav>
 <!-- HOLIDAY BANNER: delete this block after the holidays -->
 <style>.hb{background:#1f5a3d;color:#fff8ef;font-size:15px;font-weight:600}.hb .wrap{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:center;min-height:46px;padding-block:8px;text-align:center}.hb a{color:var(--y);font-weight:700}</style>
-<div class="hb"><div class="wrap"><span>🎄 Christmas week: nahi bulaya? Fikar not, hum hai na! Weekend backup is ready ✨</span><a href="this-week.html">See the Sat–Sun menu →</a></div></div>
+<div class="hb"><div class="wrap"><span>🎆 Last plan of 2026: NYE pav bhaji party at home, sorted 🥳</span><a href="this-week.html">See this week →</a></div></div>
 <!-- /HOLIDAY BANNER -->
 
 
@@ -195,6 +195,5 @@ set('rg',R.map(([img,t,s,cta,u])=>`<a class="rc" href="${u}"><img src="${img}.jp
 </script>
 <script src="plans.js"></script>
 <script src="plan.js"></script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

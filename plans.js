@@ -7,7 +7,27 @@
 // ============================================================
 window.PLANS = [
 {
-  id: "dec-21-27", label: "Dec 21–27", file: "this-week.html",
+  id: "dec-28-jan-3", label: "Dec 28 – Jan 3", file: "this-week.html",
+  intro: "Last plan of 2026! NYE pav bhaji party at home, and a light reset after.",
+  prep: ["Check fridge: use last week's leftover veggies first", "Clean shepu (dill) for Monday, it wilts in 2 days", "Soak matki today: sprouts ready by Tuesday", "Freeze Wednesday's chicken, buy Sunday's on Sat", "Pav: buy Monday (misal) + Wednesday (pav bhaji)"],
+  days: [
+    ["Monday", "Greens day", "#7a9a74", ["Sevai upma", "20 min"], ["Shepu bhaji + toor dal + jowar bhakri", "45 min", "rice works too"]],
+    ["Tuesday", "Sprouts day", "#9bb055", ["Aloo paratha + curd", "35 min", "boil potatoes Mon night"], ["Misal pav", "50 min", "matki soaked Sunday"]],
+    ["Wednesday", "Non-veg day", "#c4561f", ["Masala omelette + toast", "15 min", "veg: besan toast"], ["Chilli chicken + veg fried rice", "45 min", "veg: chilli paneer"]],
+    ["Thursday", "NYE party 🎉", "#923842", ["Bread upma", "15 min", "use up the old bread"], ["Pav bhaji for the NYE party", "50 min", "make extra bhaji for tomorrow"]],
+    ["Friday", "New Year chutti 🎆", "", ["Leftover bhaji toastie", "10 min"], ["Kitchen closed. Happy 2027! 🎆", "", "Last night's bhaji says good morning"]],
+    ["Saturday", "Reset day", "#d6b252", ["Rava sheera", "15 min", "sweet start to the year"], ["Dal khichdi + kadhi + papad", "35 min", "light reset after the party"]],
+    ["Sunday", "Sunday special", "#c4561f", ["Egg frankie", "15 min", "veg: paneer frankie"], ["Butter chicken for lunch & dinner", "60 min", "veg: paneer butter masala"]]
+  ],
+  grocery: [
+    ["Dals & grains", "#d9b867", ["Matki (misal)", "Toor dal", "Moong dal + rice (khichdi)", "Basmati rice", "Jowar flour", "Sevai (vermicelli)", "Rava", "Atta", "Besan (kadhi)"]],
+    ["Dairy, eggs & chicken", "#9bb055", ["Eggs (Wed + Sun)", "Butter (lots, it's pav bhaji)", "Fresh cream", "Curd", "Paneer (veg swaps)", "Ghee + milk", "Chicken (Wed + Sun)"]],
+    ["Veggies", "#7a9a74", ["Shepu / dill (2 bunches)", "Potatoes", "Cauliflower + green peas", "Capsicum (x2 uses)", "Carrot + beans + spring onion", "Onions + tomatoes", "Ginger + garlic", "Green chillies", "Coriander + lemons"]],
+    ["Pantry", "#8a6a4a", ["Pav (2 packs: Mon + Wed)", "Farsan (misal)", "Pav bhaji masala", "Soy + chilli sauce", "Tortillas / roti (frankie)", "Papad", "Bread"]]
+  ]
+},
+{
+  id: "dec-21-27", label: "Dec 21–27", file: "plan-dec-21-27.html",
   intro: "Holiday season = your call. Nahi bulaya? Fikar not, hum hai na!",
   prep: ["Check fridge: use last week's leftover veggies first", "Clean methi + soak chana dal for Monday", "Soak green moong to sprout (ready Tue)", "Freeze Wednesday's chicken, buy Sunday's on Sat", "Wed night: soak green moong · Fri night: soak chole"],
   days: [
