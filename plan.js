@@ -6,7 +6,7 @@
   const P = window.PLANS || [];
   const meal = (lab, m) => `<div class="meal"><small>${lab}${m[1] ? ' · ' + esc(m[1]) : ''}</small><div>${esc(m[0])}</div>${m[2] ? `<i>${esc(m[2])}</i>` : ''}</div>`;
   const dayCard = ([d, t, c, b, l]) => `<article class="day${c ? '' : ' off'}" style="--c:${c || '#3b2a20'}"><div class="top"><h3>${d}</h3><span class="tag">${esc(t)}</span></div>${meal('Breakfast', b)}${meal('Lunch + dinner', l)}</article>`;
-  const teaseCard = ([d, t, c, b, l]) => `<article class="tday${c ? '' : ' off'}" style="--c:${c || '#3b2a20'}"><h3>${d.slice(0, 3)}</h3><span class="tag">${esc(t)}</span><b>${esc(l[0])}</b></article>`;
+  const teaseCard = ([d, t, c, b, l]) => `<article class="tday${c ? '' : ' off'}" style="--c:${c || '#3b2a20'}"><h3>${d.slice(0, 3)}</h3><span class="tag">${esc(t)}</span><b>${esc(l[0]).replace(/ \+ /g, ' +\u00a0')}</b></article>`;
   const mode = document.body.dataset.plan || '';
 
   if (mode === 'teaser' && P[0]) {

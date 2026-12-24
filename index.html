@@ -75,6 +75,31 @@ nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoratio
 </div></header>
 
 <style>
+.tease{background:var(--card);padding:72px 0;border-block:1px solid var(--line)}
+.tease h2{font-size:clamp(32px,4vw,46px);font-weight:800;margin-bottom:8px}
+.tdays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin-top:8px}
+.tday{background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:14px;padding:14px 14px 16px}
+.tday h3{font-family:Caveat,cursive;font-size:32px}
+.tday .tag{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--c);padding:3px 9px;border-radius:8px;margin:4px 0 10px}
+.tday b{font-size:15px;line-height:1.35;display:block}
+.tday.off{background:var(--y);color:#3b2a20;border-top-color:#c4561f}.tday.off .tag{color:#fff;background:#5a4030}
+.gate{margin-top:24px;background:#1f5a3d;color:#fff8ef;border-radius:20px;padding:26px 30px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:24px;align-items:center}
+.gate .lock{font-size:44px}
+.gate h3{font-size:24px;margin-bottom:6px}.gate p{margin:0;opacity:.92}
+.gate .btn{background:var(--y);color:#3b2a20}
+@media(max-width:1000px){.tdays{grid-template-columns:repeat(4,minmax(0,1fr))}.tdays>:last-child{grid-column:span 2}}
+@media(max-width:640px){.tdays{grid-template-columns:repeat(2,minmax(0,1fr))}.tdays>:last-child{grid-column:1/-1}.gate{grid-template-columns:1fr;padding:22px}.gate .lock{display:none}}
+</style>
+<section class="tease" id="plan"><div class="wrap">
+  <h2>This week's plan</h2>
+  <p class="sub" style="margin-bottom:24px"><span id="tlabel"></span> · <span id="tintro"></span></p>
+  <div class="tdays" id="tdays"></div>
+  <div class="gate"><div class="lock">🔒</div><div><h3>Want the full plan?</h3><p>Breakfasts, Sunday prep, veg swaps and the complete grocery list come free on WhatsApp, every Friday.</p></div><a class="btn" href="https://whatsapp.com/channel/0029VbEragv9sBIBVHFiDM3A">Get it on WhatsApp</a></div>
+  <p class="sub" style="font-size:14px;margin:20px 0 0">We aim for balanced comfort meals, but as of now we're not nutritionists. Adjust portions and protein to your own needs. <a href="about.html">More</a></p>
+</div></section>
+<section class="sample"><div class="wrap"><a class="sbox" href="plan-dec-14-20.html"><div><span class="cv">Free sample</span><h3>See a full week, exactly as it lands on WhatsApp</h3><p>Real plan from Dec 14–20: every breakfast + main, the Sunday prep list and the full grocery list.</p></div><b>Open the sample →</b></a></div></section>
+<style>.sample{padding:0 0 40px}.sbox{display:flex;justify-content:space-between;align-items:center;gap:18px;background:#fffdf8;border:2px dashed var(--m);border-radius:18px;padding:20px 24px;color:#3b2a20;text-decoration:none}.sbox .cv{color:var(--m);font-size:22px}.sbox h3{margin:4px 0 6px;font-size:21px}.sbox p{margin:0;color:#6b5848;font-size:15px}.sbox b{white-space:nowrap;color:var(--m)}@media(max-width:640px){.sbox{flex-direction:column;align-items:flex-start}}</style>
+<style>
 .how{padding:72px 0}
 .how h2,.plan h2,.rec h2{font-size:clamp(32px,4vw,46px);font-weight:800;margin-bottom:8px}
 .sub{color:var(--soft);margin:0 0 32px;font-size:17px}
@@ -93,32 +118,6 @@ nav ul a{text-decoration:none;opacity:.9}nav ul a:hover{opacity:1;text-decoratio
     <div class="step"><b>Sun</b><h3>15-minute prep</h3><p>Soak, clean, freeze. A short checklist so weekday cooking goes faster. Shelf life is planned in, so nothing spoils.</p></div>
     <div class="step"><b>Mon</b><h3>Just cook</h3><p>Open the day, follow the dish. Recipe videos for the main dishes are on YouTube and Instagram.</p></div>
   </div>
-</div></section>
-
-<style>
-.tease{background:var(--card);padding:72px 0;border-block:1px solid var(--line)}
-.tease h2{font-size:clamp(32px,4vw,46px);font-weight:800;margin-bottom:8px}
-.tdays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin-top:8px}
-.tday{background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:14px;padding:14px 14px 16px}
-.tday h3{font-family:Caveat,cursive;font-size:32px}
-.tday .tag{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--c);padding:3px 9px;border-radius:8px;margin:4px 0 10px}
-.tday b{font-size:15px;line-height:1.35;display:block}
-.tday.off{background:var(--y);color:#3b2a20;border-top-color:var(--y)}.tday.off .tag{color:#fff;background:#5a4030}
-.gate{margin-top:24px;background:#1f5a3d;color:#fff8ef;border-radius:20px;padding:26px 30px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:24px;align-items:center}
-.gate .lock{font-size:44px}
-.gate h3{font-size:24px;margin-bottom:6px}.gate p{margin:0;opacity:.92}
-.gate .btn{background:var(--y);color:#3b2a20}
-@media(max-width:1000px){.tdays{grid-template-columns:repeat(4,minmax(0,1fr))}.tdays>:last-child{grid-column:span 2}}
-@media(max-width:640px){.tdays{grid-template-columns:repeat(2,minmax(0,1fr))}.tdays>:last-child{grid-column:1/-1}.gate{grid-template-columns:1fr;padding:22px}.gate .lock{display:none}}
-</style>
-<section class="sample"><div class="wrap"><a class="sbox" href="plan-dec-14-20.html"><div><span class="cv">Free sample</span><h3>See a full week, exactly as it lands on WhatsApp</h3><p>Real plan from Dec 14–20: every breakfast + main, the Sunday prep list and the full grocery list.</p></div><b>Open the sample →</b></a></div></section>
-<style>.sample{padding:10px 0 34px}.sbox{display:flex;justify-content:space-between;align-items:center;gap:18px;background:#fffdf8;border:2px dashed var(--m);border-radius:18px;padding:20px 24px;color:#3b2a20;text-decoration:none}.sbox .cv{color:var(--m);font-size:22px}.sbox h3{margin:4px 0 6px;font-size:21px}.sbox p{margin:0;color:#6b5848;font-size:15px}.sbox b{white-space:nowrap;color:var(--m)}@media(max-width:640px){.sbox{flex-direction:column;align-items:flex-start}}</style>
-<section class="tease" id="plan"><div class="wrap">
-  <h2>This week's plan</h2>
-  <p class="sub" style="margin-bottom:24px"><span id="tlabel"></span> · <span id="tintro"></span></p>
-  <div class="tdays" id="tdays"></div>
-  <div class="gate"><div class="lock">🔒</div><div><h3>Want the full plan?</h3><p>Breakfasts, Sunday prep, veg swaps and the complete grocery list come free on WhatsApp, every Friday.</p></div><a class="btn" href="https://whatsapp.com/channel/0029VbEragv9sBIBVHFiDM3A">Get it on WhatsApp</a></div>
-  <p class="sub" style="font-size:14px;margin:20px 0 0">We aim for balanced comfort meals, but as of now we're not nutritionists. Adjust portions and protein to your own needs. <a href="about.html">More</a></p>
 </div></section>
 
 
