@@ -9,10 +9,10 @@ window.PLANS = [
 {
   id: "dec-28-jan-3", label: "Dec 28 – Jan 3", file: "this-week.html",
   intro: "Last plan of 2026! NYE pav bhaji party at home, and a light reset after.",
-  prep: ["Check fridge: use last week's leftover veggies first", "Clean shepu (dill) for Monday, it wilts in 2 days", "Soak matki today: sprouts ready by Tuesday", "Non-veg? Freeze Wednesday's chicken, buy Sunday's fresh on Sat", "Veg? Skip the chicken, grab paneer for Wed + Sun", "Pav: buy Monday (misal) + Wednesday (pav bhaji)"],
+  prep: ["Check fridge: use last week's leftover veggies first", "Clean shepu (dill) for Monday, it wilts in 2 days", "Soak matki + moong today: sprouts ready by Tuesday", "Non-veg? Freeze Wednesday's chicken, buy Sunday's fresh on Sat", "Veg? Skip the chicken, grab paneer for Wed + Sun", "Pav: buy on Wednesday, fresh for the party"],
   days: [
     ["Monday", "Greens day", "#7a9a74", ["Sevai upma", "20 min"], ["Shepu bhaji + toor dal + jowar bhakri", "45 min", "rice works too"]],
-    ["Tuesday", "Sprouts day", "#9bb055", ["Aloo paratha + curd", "35 min", "boil potatoes Mon night"], ["Misal pav", "50 min", "matki soaked Sunday"]],
+    ["Tuesday", "Sprouts day", "#9bb055", ["Aloo paratha + curd", "35 min", "boil potatoes Mon night"], ["Mixed sprouts pulao + raita", "35 min", "matki + moong soaked Sunday"]],
     ["Wednesday", "Non-veg day", "#c4561f", ["Masala omelette + toast", "15 min", "veg: besan toast"], ["Chilli chicken + veg fried rice", "45 min", "veg: chilli paneer"]],
     ["Thursday", "NYE party 🎉", "#923842", ["Bread upma", "15 min", "use up the old bread"], ["Pav bhaji for the NYE party", "50 min", "make extra bhaji for tomorrow"]],
     ["Friday", "New Year chutti 🎆", "", ["Leftover bhaji toastie", "10 min"], ["Kitchen closed. Happy 2027! 🎆", "", "Last night's bhaji says good morning"]],
@@ -20,10 +20,10 @@ window.PLANS = [
     ["Sunday", "Sunday special", "#c4561f", ["Egg frankie", "15 min", "veg: paneer frankie"], ["Butter chicken for lunch & dinner", "60 min", "veg: paneer butter masala"]]
   ],
   grocery: [
-    ["Dals & grains", "#d9b867", ["Matki (misal)", "Toor dal", "Moong dal + rice (khichdi)", "Basmati rice", "Jowar flour", "Sevai (vermicelli)", "Rava", "Atta", "Besan (kadhi)"]],
+    ["Dals & grains", "#d9b867", ["Matki + moong (sprouts)", "Toor dal", "Moong dal + rice (khichdi)", "Basmati rice", "Jowar flour", "Sevai (vermicelli)", "Rava", "Atta", "Besan (kadhi)"]],
     ["Dairy, eggs & chicken", "#9bb055", ["Eggs (Wed + Sun)", "Butter (lots, it's pav bhaji)", "Fresh cream", "Curd", "Paneer (veg swaps)", "Ghee + milk", "Chicken (Wed + Sun)"]],
     ["Veggies", "#7a9a74", ["Shepu / dill (2 bunches)", "Potatoes", "Cauliflower + green peas", "Capsicum (x2 uses)", "Carrot + beans + spring onion", "Onions + tomatoes", "Ginger + garlic", "Green chillies", "Coriander + lemons"]],
-    ["Pantry", "#8a6a4a", ["Pav (2 packs: Mon + Wed)", "Farsan (misal)", "Pav bhaji masala", "Soy + chilli sauce", "Tortillas / roti (frankie)", "Papad", "Bread"]]
+    ["Pantry", "#8a6a4a", ["Pav (1 pack, buy Wed)", "Pav bhaji masala", "Soy + chilli sauce", "Tortillas / roti (frankie)", "Papad", "Bread"]]
   ]
 },
 {
